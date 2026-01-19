@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Food Lab | Restaurant</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<!-- ===== HEADER ===== -->
+<header class="header">
+    <div class="container">
+        <div class="logo">Food Lab</div>
+        <nav class="nav">
+            <a href="#home">Home</a>
+            <a href="#menu">Menu</a>
+            <a href="#delivery">Delivery</a>
+            <a href="#contacts">Contacts</a>
+        </nav>
+    </div>
+</header>
+
+<!-- ===== HERO ===== -->
+<section class="hero" id="home">
+    <div class="hero-content">
+        <h1>Welcome to Food Lab</h1>
+        <p>Classic food. Modern taste.</p>
+        <a href="#menu" class="btn">View Menu</a>
+    </div>
+</section>
+
+<!-- ===== MENU ===== -->
+<section class="menu" id="menu">
+    <div class="container">
+        <h2>Our Menu</h2>
+
+        <!-- Search -->
+        <input type="text" id="searchInput" placeholder="Search food..." class="search">
+
+        <!-- Categories -->
+        <div class="categories">
+            <button data-category="all">All</button>
+            <button data-category="main">Main Dishes</button>
+            <button data-category="drinks">Drinks</button>
+            <button data-category="desserts">Desserts</button>
+        </div>
+
+        <!-- Menu items -->
+        <div class="menu-items" id="menuItems">
+        </div>
+    </div>
+</section>
+
+<!-- ===== DELIVERY ===== -->
+<section class="delivery" id="delivery">
+    <div class="container">
+        <h2>Delivery & Order</h2>
+        <p>Leave your details and we will contact you</p>
+
+        <form id="orderForm" class="order-form">
+            <input type="text" placeholder="Your name" required>
+            <input type="tel" placeholder="Phone number" required>
+            <input type="text" placeholder="Delivery address" required>
+            <button type="submit" class="btn">Order Now</button>
+        </form>
+    </div>
+</section>
+
+<!-- ===== CONTACTS ===== -->
+<section class="contacts" id="contacts">
+    <div class="container">
+        <h2>Contacts</h2>
+        <p><strong>Address:</strong> 123 Food Street, City</p>
+        <p><strong>Phone:</strong> +1 234 567 890</p>
+        <p><strong>Working hours:</strong> 10:00 - 22:00</p>
+    </div>
+</section>
+
+<!-- ===== FOOTER ===== -->
+<footer class="footer">
+    <p>© 2026 Food Lab. All rights reserved.</p>
+</footer>
+
+<!-- JS -->
+<script src="js/script.js"></script>
+</body>
+</html>
